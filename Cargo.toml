@@ -3,7 +3,7 @@ name = "lyd"
 version = "0.1.0"
 edition = "2021"
 description = "Lazer Yansıtma Düellosu: dokunmatik tahtalar için iki kişilik ayna ve açı oyunu"
-license = "MIT OR Apache-2.0"
+license = "GPL-3.0-or-later"
 repository = "https://github.com/ortancasamuray/lyd"
 
 [[bin]]
